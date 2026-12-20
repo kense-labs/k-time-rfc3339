@@ -1,6 +1,6 @@
 package {
     name = "time_rfc3339"
-    version = "0.2.0"
+    version = "0.2.1"
     license = "MIT"
     edition = "2026"
     description = "K0044 K 网络时间格式 (基础库 / 时间与日历)"
